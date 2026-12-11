@@ -59,6 +59,11 @@ export const ListReports = () => {
                               columns={columns}
                               rows={reports}
                               loading={loading}
+                              initialState={{
+                                  sorting: {
+                                      sortModel: [{field: 'name', sort: 'desc'}],
+                                  },
+                              }}
                     />
                 </Box>
             </Box>
